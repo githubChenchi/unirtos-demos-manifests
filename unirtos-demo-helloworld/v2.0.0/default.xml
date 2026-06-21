@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="origin" fetch="https://github.com/githubChenchi/" />
+  <!-- Demo source repository -->
+  <project name="unirtos-demo-helloworld" path="." remote="origin" revision="v2.0.0" />
+</manifest>
